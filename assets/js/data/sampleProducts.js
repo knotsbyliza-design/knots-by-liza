@@ -1117,6 +1117,24 @@ export const SAMPLE_PRODUCTS = [
     },
   },
 
+
+  {
+    id: "kbl-clo-052",
+    sku: "KBL-CLO-052",
+    name: "Tri-striped Cozy Scarf",
+    price: 2800,
+    category: "clothing",
+    description: ``,
+    images: ["/assets/js/data/images/tristriped.jpe"],
+    availability: "accepting",
+    processingTime: "7-9 business days",
+    featured: false,
+    isNew: true,
+    variations: {
+      
+    },
+  },
+
 // --------------- BAGS------------------------ 
 
   {
@@ -2346,6 +2364,80 @@ export const SAMPLE_PRODUCTS = [
      },
   },
 
+  {
+    id: "kbl-hac-045",
+    sku: "KBL-HAC-045",
+    name: "Alpine Beanie",
+    price: 1800,
+    category: "hairaccessories",
+    description: "",
+    images: ["/assets/js/data/images/alpine.jpe", "/assets/js/data/images/pine.jpe" ],
+    availability: "accepting",
+    processingTime: "5-7 business days",
+    featured: false,
+    isNew: true,
+    variations: {
+      size: [ {value: "kids", price: 1800 },
+              { value: "Adult", price: 2100}
+      ]
+     },
+  },
+
+    {
+    id: "kbl-hac-046",
+    sku: "KBL-HAC-046",
+    name: "Chevron Beanie",
+    price: 1750,
+    category: "hairaccessories",
+    description: "",
+    images: ["/assets/js/data/images/chevron.jpe" ],
+    availability: "accepting",
+    processingTime: "5-7 business days",
+    featured: false,
+    isNew: true,
+    variations: {
+      size: [ {value: "kids", price: 1750 },
+              { value: "Adult", price: 2000}
+      ]
+     },
+  },
+
+ {
+    id: "kbl-hac-047",
+    sku: "KBL-HAC-047",
+    name: "Santa's Hat",
+    price: 1950,
+    category: "hairaccessories",
+    description: "",
+    images: ["/assets/js/data/images/santa.jpe" ],
+    availability: "accepting",
+    processingTime: "5-7 business days",
+    featured: false,
+    isNew: true,
+    variations: {
+      size: [ {value: "kids", price: 1950 },
+              { value: "Adult", price: 2400}
+      ]
+     },
+  },
+
+  
+ {
+    id: "kbl-hac-048",
+    sku: "KBL-HAC-048",
+    name: "Santa's Hat Hair pin",
+    price: 600,
+    category: "hairaccessories",
+    description: "",
+    images: ["/assets/js/data/images/santapin.jpe" ],
+    availability: "accepting",
+    processingTime: "5-7 business days",
+    featured: false,
+    isNew: true,
+    variations: {},
+  },
+
+
     //--------------HAND ACCESSORIES ----------
 
   {
@@ -2728,6 +2820,87 @@ export const SAMPLE_PRODUCTS = [
     isNew: false,
     variations: { colour: ["Cream White", "Dusty Pink", "Soft Grey", { value: "Custom", custom: true }] },
   },
+
+   {
+    id: "kbl-dec-014",
+    sku: "KBL-DEC-014",
+    name: "Christmas Tree Ornament",
+    price:  550,
+    category: "home-decor",
+    description: "",
+    images: ["/assets/js/data/images/tree.jpe"],
+    availability: "accepting",
+    processingTime: "4–6 business days",
+    featured: false,
+    isNew: true,
+    variations: { colour: ["Green", "White", "Red", { value: "Custom", custom: true }],
+                  quantity: [ { value: "single", price: 550 },
+                              { value: "set of 3", price: 1100 },
+                              {  value: "set of 5", price: 1800 }
+                  ]
+  },
+  },
+
+  {
+    id: "kbl-dec-015",
+    sku: "KBL-DEC-015",
+    name: "Frosted Cottage Ornament",
+    price:  750,
+    category: "home-decor",
+    description: "",
+    images: ["/assets/js/data/images/cottage.jpe"],
+    availability: "accepting",
+    processingTime: "4–6 business days",
+    featured: false,
+    isNew: true,
+    variations: { colour: ["brown", , { value: "Custom", custom: true }],
+                  quantity: [ { value: "single", price: 750 },
+                              { value: "set of 3", price: 1400 },
+                              {  value: "set of 5", price: 2000 }
+                  ]
+  },
+  },
+
+{
+    id: "kbl-dec-016",
+    sku: "KBL-DEC-016",
+    name: "Candy Cane Ornament",
+    price:  400,
+    category: "home-decor",
+    description: "",
+    images: ["/assets/js/data/images/candycane.jpe"],
+    availability: "accepting",
+    processingTime: "4–6 business days",
+    featured: false,
+    isNew: true,
+    variations: { 
+                  quantity: [ { value: "single", price: 400 },
+                              { value: "set of 3", price: 1000 },
+                              {  value: "set of 5", price: 1500 }              ]
+  },
+  },
+
+
+  {
+    id: "kbl-dec-017",
+    sku: "KBL-DEC-017",
+    name: "Mini Wreath Ornament",
+    price:  600,
+    category: "home-decor",
+    description: "",
+    images: ["/assets/js/data/images/wreath.jpe"],
+    availability: "accepting",
+    processingTime: "4–6 business days",
+    featured: false,
+    isNew: true,
+    variations: { 
+                  quantity: [ { value: "single", price: 600 },
+                              { value: "set of 3", price: 1100 },
+                              {  value: "set of 5", price: 1600 }
+                  ]
+  },
+  },
+
 
 
 //------------ BABY COLLECTION------------------------
